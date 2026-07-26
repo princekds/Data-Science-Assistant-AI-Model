@@ -1,0 +1,52 @@
+                    User
+                     |
+                     |
+              Upload CSV File
+                     |
+                     v
+        +---------------------------+
+        |      Streamlit UI         |
+        |      (app.py)             |
+        |                           |
+        | - File Upload             |
+        | - Dataset Preview         |
+        | - EDA Dashboard           |
+        | - AI Question Input       |
+        +---------------------------+
+                     |
+                     |
+                     v
+        +---------------------------+
+        |      Pandas Engine        |
+        |                           |
+        | - Read CSV                |
+        | - Data Statistics         |
+        | - Missing Values          |
+        | - Data Information        |
+        +---------------------------+
+                     |
+                     |
+                     v
+        +---------------------------+
+        | LangChain AI Agent        |
+        |                           |
+        | create_pandas_dataframe   |
+        | _agent()                  |
+        +---------------------------+
+                     |
+                     |
+                     v
+        +---------------------------+
+        |      Ollama Server        |
+        |   localhost:11434         |
+        |                           |
+        |     Llama 3.1:8B          |
+        +---------------------------+
+                     |
+                     |
+                     v
+             AI Generated Answer
+                     |
+                     |
+                     v
+                  User
