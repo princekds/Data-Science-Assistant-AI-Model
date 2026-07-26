@@ -1,0 +1,83 @@
+# ==========================
+# Python Cache Files
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ==========================
+# Virtual Environment
+# ==========================
+
+.venv/
+venv/
+env/
+
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+.env.*
+
+
+# ==========================
+# Streamlit
+# ==========================
+
+.streamlit/
+
+
+# ==========================
+# Jupyter Notebook Files
+# ==========================
+
+.ipynb_checkpoints/
+
+
+# ==========================
+# IDE / Editor Files
+# ==========================
+
+.vscode/
+.idea/
+
+
+# ==========================
+# Operating System Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+
+
+# ==========================
+# Temporary Files
+# ==========================
+
+*.tmp
+*.temp
+
+
+# ==========================
+# Large Dataset Files
+# ==========================
+
+*.xlsx
+*.parquet
+
+# Ignore all CSV files by default
+*.csv
+
+# But keep sample dataset
+!sample_data/sample.csv

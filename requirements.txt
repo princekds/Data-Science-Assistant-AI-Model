@@ -1,0 +1,60 @@
+# ==========================
+# Web Application Framework
+# ==========================
+
+streamlit
+
+
+# ==========================
+# Data Processing
+# ==========================
+
+pandas
+numpy
+
+
+# ==========================
+# LangChain Framework
+# ==========================
+
+langchain
+langchain-core
+langchain-community
+langchain-experimental
+
+
+# ==========================
+# Ollama Local LLM Integration
+# ==========================
+
+langchain-ollama
+
+
+# ==========================
+# Data Analysis & Visualization
+# ==========================
+
+matplotlib
+seaborn
+plotly
+
+
+# ==========================
+# Machine Learning Support
+# ==========================
+
+scikit-learn
+
+
+# ==========================
+# Jupyter / Development Support
+# ==========================
+
+ipykernel
+
+
+# ==========================
+# Environment Management
+# ==========================
+
+python-dotenv
